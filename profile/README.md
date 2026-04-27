@@ -5,7 +5,8 @@ Open standard for B2B data exchange in the bicycle industry.
 Veloconnect defines XML-based APIs for order processing, catalog access, 
 stock information, and sales data exchange between bicycle retailers and suppliers.
 
-Maintained by [DiBike – Digitize Bike Business Group](https://www.dibike.org)
+Maintained by [DiBike – Digitize Bike Business Group](https://www.dibike.org/en)
+
 Documentation at [Veloconnect](https://www.veloconnect.de/en/documentation)
 
 
