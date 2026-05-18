@@ -17,9 +17,12 @@ Veloconnect is maintained and coordinated by DiBike – Digitize Bike Business G
 This GitHub organization provides:
 
 - Official XSD schemas
+- Technical resources
 - Bruno/Postman collections
 - Example API requests
 - Developer resources for implementation and testing
+
+The XSD schemas published in this repository are the authoritative technical definitions of the Veloconnect standard.
 
 ## Supported Versions
 
